@@ -1,6 +1,6 @@
 You can include your ads in the Facebook Instant Article version of your page. However you need to use the correct markup for these. 
 
-It is advised to filter the content whilst in the context of an simple Facebook Instant Article as documented above, and append the ad code.
+It is advised to filter the content whilst in the context of an simple Facebook Instant Article [as documented here](https://github.com/whyisjake/Simple-Instant-Articles-for-Facebook/wiki/Customizing-your-content), and append the ad code.
 
 Note the ad code is sandboxed within an iFrame and any code within has no access to anything outside. All JS required by the ads must be included inside the iFrame.
 
