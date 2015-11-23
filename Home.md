@@ -7,5 +7,5 @@ See the pages listed below for more information about how to do this.
 
 - [[Modifying posts shown in feed.|Modifying-posts-shown-in-feed]]
 - [[Modifying post content.|Customizing-your-content]]
-- [[Including adverts|ads]]
+- [[Including ads|ads]]
 - [[Adding analytics and tracking|analytics]]
