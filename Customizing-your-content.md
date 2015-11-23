@@ -2,7 +2,7 @@ You may wish to make changes to a post content ONLY when viewed as a Facebook In
 
 The plugin fires 2 actions before the article is rendered. If you add any further actions or filters here, they will only be applied for Instant Articles.
 
-- `simple_fb_pre_render` is fired before a single article is rendered.
+- `simple_fb_pre_render` is fired before a single article is rendered (not in the feed).
 - `simple_fb_before_feed` is fired before the feed is rendered.
 - You probably want to hook in on both.
 
