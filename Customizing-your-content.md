@@ -1,6 +1,3 @@
-Customizing your content for Facebook Instant Articles.
-=======================================================
-
 If may wish to make changes to a post content ONLY when viewed as a Facebook Instant Article. The plugin fires 2 actions before the article is rendered. If you add any further actions or filters here, they will only be applied for Instant Articles.
 
 `simple_fb_pre_render` is fired before a single article is rendered.
