@@ -5,6 +5,7 @@ The plugin aims to provide basic functionality out of the box, but also allows f
 
 See the pages listed below for more information about how to do this.
 
-- [[Customizing your content.|Customizing-your-content]]
-- [[Ads|ads]]
-- [[Analytics|analytics]]
+- [[Modifying post content.|Customizing-your-content]]
+    - [[Ads|ads]]
+    - [[Analytics|analytics]]
+- [[Modifying posts shown in feed.|Modifying-posts-shown-in-feed]]
