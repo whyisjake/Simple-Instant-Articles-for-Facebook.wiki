@@ -35,7 +35,7 @@ function simple_fb_ia_append_analytics_code( $content_html );
 	$analytics_code = '// Output all analytics code here.';
 
 	$analytics_code = sprintf(
-		'<figure class="op-ad"><iframe>%s</iframe></figure>'
+		'<figure class="op-tracker"><iframe>%s</iframe></figure>'
 		$analytics_code
 	);
 
