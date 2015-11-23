@@ -10,22 +10,10 @@ See an example below:
 
 ```php
 <?php
-
-add_action( 'simple_fb_pre_render', 'simple_fb_ia_content_modifications' );
-add_action( 'simple_fb_before_feed', 'simple_fb_ia_content_modifications' );
-
-/**
- * Setup Content Modifications.
- *
- * By calling this on simple_fb_pre_render and simple_fb_before_feed,
- * the changes will only be made when rendering the post in the Facebook Instant Article feed and single post view. 
- */ 
-function simple_fb_ia_content_modifications() {
-    add_filter( 'the_content', 'simple_fb_ia_append_analytics_code');
-}
-
 /**
  * Append FB IA analytics code to content.
+ * 
+ * Should be added as a filter on the_content when in the context of a FB IA.
  * 
  * @param  string $content_html
  * @return string $content_html
