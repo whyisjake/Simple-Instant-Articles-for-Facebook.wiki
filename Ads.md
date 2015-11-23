@@ -1,6 +1,3 @@
-Ads
-===
-
 You can include your ads in the Facebook Instant Article version of your page. However you need to use the correct markup for these. 
 
 It is advised to filter the content whilst in the context of an simple Facebook Instant Article as documented above, and append the ad code.
